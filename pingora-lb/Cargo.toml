@@ -1,0 +1,13 @@
+[package]
+name = "pingora-lb"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pingora-core         = "0.6"
+pingora-proxy        = "0.6"
+pingora-load-balancing = "0.6"
+async-trait = "0.1"
+env_logger  = "0.10"
+log         = "0.4"
+tokio       = { version = "1", features = ["macros", "rt-multi-thread", "time"] }

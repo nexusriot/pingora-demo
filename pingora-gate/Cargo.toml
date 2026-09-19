@@ -1,0 +1,15 @@
+[package]
+name = "pingora-gate"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pingora-core  = "0.6"
+pingora-proxy = "0.6"
+pingora-http  = "0.6"
+async-trait   = "0.1"
+env_logger    = "0.10"
+log           = "0.4"
+http          = "1"
+dashmap       = "5"
+once_cell     = "1"
